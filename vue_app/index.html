@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>山西文旅智能助手 - Vue版</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body>
+    <div id="app">
+        <!-- 头部导航 -->
+        <header class="app-header">
+            <div class="header-content">
+                <div class="app-title">
+                    <span class="icon">🏯</span>
+                    <span>山西文旅智能助手</span>
+                </div>
+                <div class="header-controls">
+                    <button class="theme-toggle" @click="toggleTheme">
+                        {{ themeIcon }}
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- 主内容区域 -->
+        <main class="main-content">
+            <!-- 模式选择器 -->
+            <div class="mode-selector">
+                <button 
+                    class="mode-button" 
+                    :class="{ active: currentMode === 'online' }"
+                    @click="switchMode('online')"
+                >
+                    <span class="icon">🌐</span>
+                    <span>有线模式</span>
+                </button>
+                <button 
+                    class="mode-button" 
+                    :class="{ active: currentMode === 'offline' }"
+                    @click="switchMode('offline')"
+                >
+                    <span class="icon">📚</span>
+                    <span>离线模式</span>
+                </button>
+            </div>
+
+            <!-- 状态指示器 -->
+            <div class="status-indicator">
+                <div class="status-badge" :class="statusClass">
+                    <span class="icon">{{ statusIcon }}</span>
+                    <span>{{ statusText }}</span>
+                </div>
+            </div>
+
+            <!-- 聊天区域 -->
+            <div class="chat-container">
+                <div class="messages-container" ref="messagesContainer">
+                    <div 
+                        v-for="message in messages" 
+                        :key="message.id"
+                        class="message-bubble"
+                        :class="{
+                            'user-message': message.role === 'user',
+                            'assistant-message': message.role === 'assistant'
+                        }"
+                    >
+                        <div class="message-content">{{ message.content }}</div>
+                        <div class="message-time">{{ message.timestamp }}</div>
+                    </div>
+                    
+                    <!-- 加载动画 -->
+                    <div v-if="isLoading" class="loading-container">
+                        <div class="loading-text">正在思考中</div>
+                        <div class="loading-dots">
+                            <div class="loading-dot"></div>
+                            <div class="loading-dot"></div>
+                            <div class="loading-dot"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 输入区域 -->
+            <div class="input-container">
+                <div class="input-wrapper">
+                    <input 
+                        type="text" 
+                        v-model="userInput" 
+                        @keyup.enter="sendMessage"
+                        placeholder="请输入您关于山西旅游的问题..."
+                        class="chat-input"
+                        :disabled="isLoading"
+                    >
+                    <button 
+                        class="send-button" 
+                        @click="sendMessage"
+                        :disabled="!userInput.trim() || isLoading"
+                    >
+                        <span class="icon">📤</span>
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <!-- 通知组件 -->
+        <div v-if="notification.show" class="notification" :class="notification.type">
+            <span class="notification-icon">{{ notification.icon }}</span>
+            <span class="notification-text">{{ notification.message }}</span>
+            <button class="notification-close" @click="hideNotification">×</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

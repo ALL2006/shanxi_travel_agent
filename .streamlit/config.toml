@@ -1,0 +1,22 @@
+[server]
+# 服务器配置 - 优化版本
+port = 8503
+address = "0.0.0.0"  # 绑定到所有网络接口，确保多设备可访问
+enableCORS = true
+maxUploadSize = 200
+enableXsrfProtection = true
+
+# 性能优化配置
+headless = false
+
+[browser]
+# 浏览器配置
+gatherUsageStats = false
+
+[theme]
+# 现代化主题配置
+primaryColor = "#3B82F6"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F2F6"
+textColor = "#111111"
+font = "sans serif"

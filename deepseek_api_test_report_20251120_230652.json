@@ -1,0 +1,104 @@
+{
+  "test_summary": {
+    "total_tests": 8,
+    "successful_tests": 8,
+    "failed_tests": 0,
+    "success_rate": 100.0,
+    "average_response_time": 19.04625
+  },
+  "detailed_results": [
+    {
+      "test_id": 1,
+      "category": "简单事实查询",
+      "question": "介绍一下五台山",
+      "response": "根据网络搜索结果：\n\n这是关于介绍一下五台山的模拟搜索结果。在实际应用中，这里会显示真实的网络搜索结果。",
+      "response_time": 16.75,
+      "response_length": 52,
+      "has_content": true,
+      "timestamp": "2025-11-20T23:04:29.123234",
+      "status": "success"
+    },
+    {
+      "test_id": 2,
+      "category": "简单事实查询",
+      "question": "平遥古城有哪些必看景点？",
+      "response": "根据网络搜索结果：\n\n这是关于平遥古城有哪些必看景点？的模拟搜索结果。在实际应用中，这里会显示真实的网络搜索结果。",
+      "response_time": 13.7,
+      "response_length": 57,
+      "has_content": true,
+      "timestamp": "2025-11-20T23:04:43.822673",
+      "status": "success"
+    },
+    {
+      "test_id": 3,
+      "category": "逻辑推理",
+      "question": "如果我想在山西进行3天的文化之旅，应该怎么安排行程？",
+      "response": "根据网络搜索结果：\n\n这是关于如果我想在山西进行3天的文化之旅，应该怎么安排行程？的模拟搜索结果。在实际应用中，这里会显示真实的网络搜索结果。",
+      "response_time": 17.28,
+      "response_length": 71,
+      "has_content": true,
+      "timestamp": "2025-11-20T23:05:02.106080",
+      "status": "success"
+    },
+    {
+      "test_id": 4,
+      "category": "逻辑推理",
+      "question": "比较一下云冈石窟和龙门石窟的艺术特点",
+      "response": "根据网络搜索结果：\n\n这是关于比较一下云冈石窟和龙门石窟的艺术特点的模拟搜索结果。在实际应用中，这里会显示真实的网络搜索结果。",
+      "response_time": 27.68,
+      "response_length": 63,
+      "has_content": true,
+      "timestamp": "2025-11-20T23:05:30.782904",
+      "status": "success"
+    },
+    {
+      "test_id": 5,
+      "category": "指令执行",
+      "question": "请帮我制定一个山西美食探索路线",
+      "response": "根据网络搜索结果：\n\n这是关于请帮我制定一个山西美食探索路线的模拟搜索结果。在实际应用中，这里会显示真实的网络搜索结果。",
+      "response_time": 26.56,
+      "response_length": 60,
+      "has_content": true,
+      "timestamp": "2025-11-20T23:05:58.341684",
+      "status": "success"
+    },
+    {
+      "test_id": 6,
+      "category": "指令执行",
+      "question": "列出山西最值得参观的5个历史古迹，并说明理由",
+      "response": "根据网络搜索结果：\n\n这是关于列出山西最值得参观的5个历史古迹，并说明理由的模拟搜索结果。在实际应用中，这里会显示真实的网络搜索结果。",
+      "response_time": 14.46,
+      "response_length": 67,
+      "has_content": true,
+      "timestamp": "2025-11-20T23:06:13.802027",
+      "status": "success"
+    },
+    {
+      "test_id": 7,
+      "category": "复杂查询",
+      "question": "山西有哪些适合家庭旅游的景点？需要考虑老人和小孩的需求",
+      "response": "根据网络搜索结果：\n\n这是关于山西有哪些适合家庭旅游的景点？需要考虑老人和小孩的需求的模拟搜索结果。在实际应用中，这里会显示真实的网络搜索结果。",
+      "response_time": 19.72,
+      "response_length": 72,
+      "has_content": true,
+      "timestamp": "2025-11-20T23:06:34.521420",
+      "status": "success"
+    },
+    {
+      "test_id": 8,
+      "category": "复杂查询",
+      "question": "山西的晋商文化对现代商业有什么启示？",
+      "response": "根据网络搜索结果：\n\n这是关于山西的晋商文化对现代商业有什么启示？的模拟搜索结果。在实际应用中，这里会显示真实的网络搜索结果。",
+      "response_time": 16.22,
+      "response_length": 63,
+      "has_content": true,
+      "timestamp": "2025-11-20T23:06:51.743971",
+      "status": "success"
+    }
+  ],
+  "test_config": {
+    "api_key_configured": true,
+    "network_mode": "online",
+    "qa_data_count": 19
+  }
+}
